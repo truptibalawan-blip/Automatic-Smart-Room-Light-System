@@ -49,6 +49,10 @@ Platform: Tinkercad
 - Smart classrooms
 - Automatic room illumination
 
+🔗 Tinkercad Simulation Link
+Click the link below to view the project circuit and simulation:
+"https://www.tinkercad.com/things/l19y2Aw4nL2-glorious-snicket-rottis/editel?sharecode=D5qjwweB4fcUbqwJV7vQLJDJ9sPR25dB2XITiFj4dy4"
+
 📌 Conclusion
 
 This project demonstrates a simple and effective automatic lighting system using Arduino and a light sensor. It helps reduce manual operation and unnecessary electricity consumption through sensor-based automation.
